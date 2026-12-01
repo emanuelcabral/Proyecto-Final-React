@@ -4,8 +4,8 @@
 
 Versión final del proyecto desarrollada con **React, Vite, React Router, Context API y Firebase (Authentication y Firestore)** para la entrega final de **Talento Lab**.
 
-🔗 **Demo online:** `[URL_DE_TU_DEMO_NUEVA]`
-📦 **Repositorio:** `[URL_DE_TU_NUEVO_REPO]`
+🔗 **Demo online:** `(https://vivero-malva2.vercel.app/)`
+📦 **Repositorio:** `(https://github.com/emanuelcabral/Proyecto-Final-React.git)`
 
 ---
 
