@@ -76,10 +76,13 @@ Versión final del proyecto desarrollada con **React, Vite, React Router, Contex
 
 ## 📁 Estructura del proyecto
 
+```text
 vivero-malva-final/
 ├── public/
 │   ├── img/                        # Imágenes de productos, slider y servicios
-│   └── productos.json              # Datos iniciales / respaldo
+│   ├── productos.json              # Datos iniciales / respaldo
+│   ├── robots.txt                  # Reglas de rastreo para buscadores
+│   └── sitemap.xml                 # Mapa del sitio
 ├── src/
 │   ├── components/
 │   │   ├── layout/
@@ -109,6 +112,7 @@ vivero-malva-final/
 │   ├── App.jsx                     # Rutas de la aplicación
 │   ├── main.jsx                    # Punto de entrada
 │   └── index.css                   # Estilos globales
+├── .gitignore
 ├── index.html
 ├── package.json
 └── vite.config.js
