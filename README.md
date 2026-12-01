@@ -123,7 +123,7 @@ Necesitás tener instalado [Node.js](https://nodejs.org/) 18 o superior y crear 
 
 ```bash
 # 1. Clonar el nuevo repositorio
-git clone [URL_DE_TU_NUEVO_REPO]
+git clone https://github.com/emanuelcabral/Proyecto-Final-React.git
 cd vivero-malva-final
 
 # 2. Instalar dependencias
