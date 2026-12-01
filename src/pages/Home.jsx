@@ -4,6 +4,7 @@ import Item from "../components/Item.jsx";
 import SmartImage from "../components/SmartImage.jsx";
 import Seo from "../components/Seo.jsx";
 
+
 const slides = [
   {
     kicker: "Somos Vivero Malva",
