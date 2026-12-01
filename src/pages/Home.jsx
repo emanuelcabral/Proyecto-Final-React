@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Item from "../components/Item.jsx";
 import SmartImage from "../components/SmartImage.jsx";
-import Seo from "../components/seo.jsx";
+import Seo from "../components/Seo.jsx";
 
 const slides = [
   {
